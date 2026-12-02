@@ -48,15 +48,7 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "veteran",
-      "from": "1",
-      "to": "2",
-      "at": "2026-11-25T01:23:48.939Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-01",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-30",
         "cleared": 0,
@@ -480,5 +477,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-01T07:42:08.966Z"
+  "syncedAt": "2026-12-02T14:24:49.367Z"
 }
