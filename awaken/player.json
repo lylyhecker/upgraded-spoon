@@ -2,7 +2,7 @@
   "login": "lylyhecker",
   "level": 6,
   "overall": "B",
-  "overallPercentile": 0.8624891558770653,
+  "overallPercentile": 0.862867578549394,
   "layout": "bento_compact",
   "class": {
     "name": "Illusionist",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 170,
+      "value": 172,
       "rank": "B",
-      "percentile": 0.7877883894998234
+      "percentile": 0.7899572235676414
     },
     {
       "code": "AGI",
@@ -48,7 +48,15 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "night-owl",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-03T18:47:15.478Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 170
+      "value": 172
     },
     {
       "id": "unbroken",
@@ -77,8 +85,8 @@
     },
     {
       "id": "night-owl",
-      "tier": 1,
-      "value": 27
+      "tier": 2,
+      "value": 30
     },
     {
       "id": "early-bird",
@@ -88,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 38
+      "value": 37
     },
     {
       "id": "gate-opener",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 12
+      "value": 13
     },
     {
       "id": "daily-grinder",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 29
+      "value": 30
     },
     {
       "id": "boss-slayer",
@@ -168,7 +176,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 4
+      "value": 5
     },
     {
       "id": "collector",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-03",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-01",
         "cleared": 0,
@@ -462,11 +475,11 @@
     "perfectDays": 2,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 29,
+    "questsDone": 30,
     "bosses": [
       "2026-10-05"
     ],
-    "escapes": 4,
+    "escapes": 5,
     "kinds": [
       "contribute",
       "two-repos",
@@ -477,5 +490,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-02T14:24:49.367Z"
+  "syncedAt": "2026-12-03T18:47:15.478Z"
 }
