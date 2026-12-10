@@ -91,7 +91,7 @@
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 2
+      "value": 0
     },
     {
       "id": "weekend-warrior",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-09",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-08",
         "cleared": 0,
@@ -480,11 +485,6 @@
         "date": "2026-10-10",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-09",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 2,
@@ -505,5 +505,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-09T02:31:40.632Z"
+  "syncedAt": "2026-12-10T06:48:25.917Z"
 }
