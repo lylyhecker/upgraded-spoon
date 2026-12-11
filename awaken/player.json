@@ -48,15 +48,7 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "night-owl",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-03T18:47:15.478Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-10",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-09",
         "cleared": 0,
@@ -480,11 +477,6 @@
         "date": "2026-10-11",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-10",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 2,
@@ -505,5 +497,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-10T06:48:25.917Z"
+  "syncedAt": "2026-12-11T08:31:04.624Z"
 }
