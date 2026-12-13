@@ -9,7 +9,7 @@
     "element": "Wind",
     "from": "HTML"
   },
-  "title": "The Collector",
+  "title": "Weekend Warrior",
   "stats": [
     {
       "code": "STR",
@@ -48,7 +48,15 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "weekend-warrior",
+      "from": "2",
+      "to": "3",
+      "at": "2026-12-13T06:50:31.986Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -87,8 +95,8 @@
     },
     {
       "id": "weekend-warrior",
-      "tier": 2,
-      "value": 37
+      "tier": 3,
+      "value": 45
     },
     {
       "id": "gate-opener",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 13
+      "value": 11
     },
     {
       "id": "daily-grinder",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-12",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-11",
         "cleared": 0,
@@ -472,11 +485,6 @@
         "date": "2026-10-13",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-12",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 2,
@@ -497,5 +505,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-12T08:43:08.110Z"
+  "syncedAt": "2026-12-13T06:50:31.986Z"
 }
