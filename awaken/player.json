@@ -1,8 +1,8 @@
 {
   "login": "lylyhecker",
-  "level": 6,
+  "level": 5,
   "overall": "B",
-  "overallPercentile": 0.862867578549394,
+  "overallPercentile": 0.8586318188178984,
   "layout": "bento_compact",
   "class": {
     "name": "Illusionist",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 8,
-      "rank": "A",
-      "percentile": 0.8870569955105061
+      "value": 7,
+      "rank": "B",
+      "percentile": 0.8495905783669857
     },
     {
       "code": "LUK",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "A",
+      "to": "B",
+      "at": "2026-12-14T07:01:35.286Z"
+    },
     {
       "kind": "achievement",
       "subject": "weekend-warrior",
@@ -101,7 +108,7 @@
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 7
+      "value": 5
     },
     {
       "id": "raider",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-13",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-12",
         "cleared": 0,
@@ -480,11 +492,6 @@
         "date": "2026-10-14",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-13",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 2,
@@ -505,5 +512,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-13T06:50:31.986Z"
+  "syncedAt": "2026-12-14T07:01:35.286Z"
 }
