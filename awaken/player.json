@@ -215,6 +215,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-18",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-12-17",
         "cleared": 0,
         "total": 3
@@ -508,11 +513,6 @@
         "date": "2026-10-19",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-18",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 2,
@@ -533,5 +533,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-17T21:10:14.375Z"
+  "syncedAt": "2026-12-18T21:06:45.637Z"
 }
