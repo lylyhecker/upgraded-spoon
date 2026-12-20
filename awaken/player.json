@@ -76,13 +76,6 @@
       "from": "A",
       "to": "B",
       "at": "2026-12-14T07:01:35.286Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "weekend-warrior",
-      "from": "2",
-      "to": "3",
-      "at": "2026-12-13T06:50:31.986Z"
     }
   ],
   "achievements": [
@@ -214,6 +207,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-20",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-19",
         "cleared": 0,
@@ -508,11 +506,6 @@
         "date": "2026-10-21",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-20",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 2,
@@ -533,5 +526,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-19T20:13:40.817Z"
+  "syncedAt": "2026-12-20T20:33:41.180Z"
 }
